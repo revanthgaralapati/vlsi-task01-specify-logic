@@ -1,0 +1,5 @@
+Baseline check: 16/16 synthetic rows verified, 0 mismatches
+------------------------------------------------------------
+T01 | Normal input (T08: reset=0, enable=1, input_a=1, input_b=1) -> observed_output=1
+T02 | Missing or empty input (synthetic: input_a='') -> REJECTED: Missing or empty input: 'input_a'
+T03 | Constraint violation (synthetic: input_b='2') -> REJECTED: Constraint violation on 'input_b': got '2', expected binary (0 or 1)

@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,"Normal input (synthetic case T08: reset=0, enable=1, input_a=1, input_b=1 plus all 16 baseline rows)","output=1 for T08; 0 mismatches across 16/16 baseline rows","output=1; 16/16 synthetic rows verified, 0 mismatches",PASS,"evidence/validation-log.txt; evidence/validation-screenshot.png"
+T02,"Missing or empty input (synthetic: reset=0, enable=1, input_a='', input_b=1)","Reject input with explicit missing-value error; do not silently replace with 0","REJECTED: Missing or empty input: 'input_a'",PASS,"evidence/validation-log.txt; evidence/validation-screenshot.png"
+T03,"Constraint violation (synthetic: reset=0, enable=1, input_a=1, input_b='2', non-binary)","Reject input with explicit binary constraint violation error","REJECTED: Constraint violation on 'input_b': got '2', expected binary (0 or 1)",PASS,"evidence/validation-log.txt; evidence/validation-screenshot.png"
